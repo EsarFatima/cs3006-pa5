@@ -1,0 +1,32 @@
+==== PA5 machine report: M4 ====
+Captured               2026-11-26 07:13:03 UTC
+Hostname               haleemah-vmware
+User                   haleemah
+OS                     Ubuntu 24.04.4 LTS
+Kernel                 6.18.45-23L0554-pdc
+Environment            native Linux
+---- CPU ----
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              13th Gen Intel(R) Core(TM) i5-13420H
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+L3 cache:                                48 MiB (4 instances)
+Physical cores         4
+---- Memory ----
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       442Mi       7.2Gi       1.1Mi       401Mi       7.3Gi
+---- Power ----
+On AC power            NO (plug in before measuring)
+---- Network ----
+enp0s3           UP             192.168.0.123/24 metric 100
+Default interface      enp0s3
+Link type              wired, or unknown (WSL2 hides it: record it by hand)
+Link speed (Mb/s)      1000
+---- Toolchain ----
+gcc                    gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpicc                  mpicc: Open MPI 4.1.6 (Language: C)
+mpirun                 mpirun (Open MPI) 4.1.6
+SHA of pa5_common.h    ce8e4afb168960c0
+==== end ====
