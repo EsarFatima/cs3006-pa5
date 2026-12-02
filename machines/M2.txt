@@ -1,30 +1,29 @@
 ==== PA5 machine report: M2 ====
-Captured               2026-11-26 12:08:11 PKT
-Hostname               DESKTOP-RPDH2ER
+Captured               2026-12-02 11:00:35 UTC
+Hostname               esaar
 User                   esaar
-OS                     Ubuntu 24.04.3 LTS
-Kernel                 6.6.87.2-microsoft-standard-WSL2
-Environment            WSL2
+OS                     Ubuntu 24.04.4 LTS
+Kernel                 6.8.0-147-generic
+Environment            VirtualBox VM
 ---- CPU ----
-Architecture:                         x86_64
-CPU(s):                               8
-Model name:                           Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
-Thread(s) per core:                   2
-Core(s) per socket:                   4
-Socket(s):                            1
-L3 cache:                             6 MiB (1 instance)
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+L3 cache:                                24 MiB (4 instances)
 Physical cores         4
 ---- Memory ----
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.3Gi        14Gi       3.5Mi       298Mi        14Gi
+Mem:           7.8Gi       428Mi       7.2Gi       1.1Mi       354Mi       7.3Gi
 ---- Power ----
 On AC power            yes
 ---- Network ----
-lo               UNKNOWN        10.255.255.254/32 
-eth0             UP             192.168.0.62/24 
-Default interface      eth0
+enp0s3           UP             10.156.166.161/24 metric 100 
+Default interface      enp0s3
 Link type              wired, or unknown (WSL2 hides it: record it by hand)
-Link speed (Mb/s)      10000
+Link speed (Mb/s)      -1
 ---- Toolchain ----
 gcc                    gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
 mpicc                  mpicc: Open MPI 4.1.6 (Language: C)
