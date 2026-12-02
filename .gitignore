@@ -3,3 +3,14 @@ localsort
 oddeven
 test_quicksort
 test_quicksort_omp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated submission archive and staging folder
+CS3006_PA5_Submission.zip
+CS3006_PA5_Submission/
+
+# Temporary files
+*.tmp
