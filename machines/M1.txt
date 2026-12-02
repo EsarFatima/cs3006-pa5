@@ -1,4 +1,4 @@
-==== PA5 machine report: M1 ====
+==== PA5 machine report: M2 ====
 Captured               2026-11-22 21:09:59 PKT
 Hostname               DESKTOP-RPDH2ER
 User                   esaar
