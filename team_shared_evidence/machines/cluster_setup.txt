@@ -1,0 +1,73 @@
+CS3006 PA5 - Cluster Configuration and Setup
+=============================================
+
+1. Cluster Overview
+-------------------
+The project was evaluated using four Ubuntu virtual machines hosted
+on four separate physical laptops. Each virtual machine was configured
+with four physical CPU cores and Open MPI 4.1.6.
+
+The machines were connected through a shared mobile hotspot. Their
+virtual network adapters used bridged networking so that the machines
+could communicate over the local network.
+
+2. Machine Addressing
+---------------------
+M1: 10.156.166.123
+M2: 10.156.166.161
+M3: 10.156.166.210
+M4: 10.156.166.101
+
+The hostnames m1, m2, m3, and m4 were configured on M1 for hostname
+resolution. The corresponding MPI hostfiles are stored in the hosts/
+directory. Each machine is assigned one MPI slot.
+
+3. MPI Configuration
+--------------------
+Open MPI version 4.1.6 was installed on all four machines.
+GCC version 13.3 was used for compilation.
+
+Passwordless SSH access for the shared pa5 account was configured
+between the machines to allow MPI to launch remote processes.
+
+The cluster hello test successfully launched MPI processes on all
+four machines. The output recorded the hostnames of M1, M2, M3, and M4,
+and the command returned exit code 0.
+
+4. OpenMP Configuration
+-----------------------
+Each machine was configured to use four OpenMP threads per MPI rank,
+corresponding to its four available physical CPU cores.
+
+For cluster runs, one MPI rank was assigned to each participating
+machine. OMP_NUM_THREADS was set to 4 for the sorting processes.
+
+5. Network Observations
+-----------------------
+The machines communicated over a shared mobile hotspot using bridged
+virtual network adapters.
+
+Although the virtual network adapters reported a link speed of
+1000 Mb/s, this value represents the adapter-reported link speed and
+not the measured end-to-end throughput between machines.
+
+Network tests showed limited and asymmetric throughput between
+machines, along with packet loss during UDP testing. In particular,
+the measured M1-to-M2 throughput was approximately 418 Kbit/s, while
+the reverse direction was approximately 13.7 Mbit/s. A UDP test at
+1 Mbit/s also showed approximately 11 percent packet loss.
+
+These network conditions caused communication overhead to dominate
+some distributed sorting experiments. A full-size distributed run
+with multiple machines did not complete within the allowed timeout.
+The alternative 1,000,000-element distributed experiments were
+therefore conducted and are documented separately from the required
+full-size M1-only measurements.
+
+6. Evidence
+-----------
+Machine configurations: machines/M1.txt through machines/M4.txt
+MPI hostfiles: hosts/hosts1 through hosts/hosts4
+Four-machine hello test: logs/cluster_hello.txt
+Cluster diagnostic test: logs/cluster_tests.txt
+Detailed sorting measurements: results/raw.csv

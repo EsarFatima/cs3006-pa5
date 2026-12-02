@@ -1,0 +1,5 @@
+rank 0 on esaar: threads=4 keys=2500 local=0.012205 comm=0.015355 merge=0.000090
+rank 1 on esaar: threads=4 keys=2500 local=0.014379 comm=0.015237 merge=0.000479
+rank 2 on esaar: threads=4 keys=2500 local=0.018351 comm=0.007142 merge=0.000153
+rank 3 on esaar: threads=4 keys=2500 local=0.014992 comm=0.014943 merge=0.000081
+RESULT,4,10000,0.031387,0.018351,0.015355,0.000479,OK

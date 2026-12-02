@@ -1,0 +1,6 @@
+Random/duplicate values: PASS
+Already sorted: PASS
+Reverse sorted: PASS
+All duplicates: PASS
+Single element: PASS
+Empty array: PASS

@@ -1,0 +1,12 @@
+CS3006 PA5 - M3 Part D 1M Measurements
+=======================================
+N: 1000000 | Seed: 3006 | Cutoff: 4096
+MPI ranks: 3 | OpenMP threads per rank: 4
+
+EVIDENCE NOTE:
+The original logs/part_d_m3_1m.txt did not capture the RESULT lines.
+The following records were recovered from results/raw.csv. They are not reconstructed terminal output.
+
+RESULT,3,1000000,118.621050,0.025359,118.583418,0.006255,OK
+RESULT,3,1000000,166.205122,0.023165,166.147534,0.003948,OK
+RESULT,3,1000000,280.461350,0.023574,280.170148,0.005566,OK

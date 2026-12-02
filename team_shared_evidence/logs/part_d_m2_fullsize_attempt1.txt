@@ -1,0 +1,14 @@
+===== PART D: M1 + M2, FULL SIZE, ATTEMPT 1 =====
+Date: Wed Dec  2 01:37:24 PM PKT 2026
+N: 134217728 | Seed: 3006 | Cutoff: 4096
+OMP threads per rank: 4
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+mpirun: Forwarding signal 18 to job
+MPI_EXIT_CODE: 124

@@ -1,0 +1,33 @@
+===== M1 RUN 1 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=134217728 local=6.064917 comm=0.000000 merge=0.000000
+RESULT,1,134217728,6.064919,6.064917,0.000000,0.000000,OK
+===== M1 RUN 2 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=134217728 local=8.464001 comm=0.000000 merge=0.000000
+RESULT,1,134217728,8.464002,8.464001,0.000000,0.000000,OK
+===== M1 RUN 3 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=134217728 local=7.146604 comm=0.000000 merge=0.000000
+RESULT,1,134217728,7.146605,7.146604,0.000000,0.000000,OK

@@ -1,0 +1,37 @@
+===== M1 ONLY: 1M, THREE-RUN EXPERIMENT =====
+Date: Wed Dec  2 02:21:20 PM PKT 2026
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=1000000 local=0.029508 comm=0.000000 merge=0.000000
+RESULT,1,1000000,0.029509,0.029508,0.000000,0.000000,OK
+MPI_EXIT_CODE: 0
+===== M1 RUN 2 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=1000000 local=0.032027 comm=0.000000 merge=0.000000
+RESULT,1,1000000,0.032028,0.032027,0.000000,0.000000,OK
+
+===== M1 RUN 3 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=1000000 local=0.032656 comm=0.000000 merge=0.000000
+RESULT,1,1000000,0.032658,0.032656,0.000000,0.000000,OK
+

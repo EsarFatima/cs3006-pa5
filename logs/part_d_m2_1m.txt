@@ -1,0 +1,49 @@
+===== PART D ALTERNATIVE: M1 + M2, 1M =====
+Date: Wed Dec  2 02:22:03 PM PKT 2026
+N: 1000000 | Seed: 3006 | Cutoff: 4096
+OMP threads per rank: 4
+===== M2 CONFIGURATION RUN 1 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+esaar.3037Problem obtaining CPU time base, detected to be 100 pico/cycle, adjusted to safe default 500 picos/cycle
+rank 0 on zara-hassan-VMware: threads=4 keys=500000 local=0.014742 comm=49.967034 merge=0.003436
+rank 1 on esaar: threads=4 keys=500000 local=0.009006 comm=9.078167 merge=0.001030
+RESULT,2,1000000,50.816625,0.014742,49.967034,0.003436,OK
+MPI_EXIT_CODE: 0
+
+===== M2 CONFIGURATION RUN 2 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+esaar.3094Problem obtaining CPU time base, detected to be 66 pico/cycle, adjusted to safe default 500 picos/cycle
+rank 0 on zara-hassan-VMware: threads=4 keys=500000 local=0.014493 comm=54.820446 merge=0.002296
+rank 1 on esaar: threads=4 keys=500000 local=0.008760 comm=9.013275 merge=0.002641
+RESULT,2,1000000,54.837400,0.014493,54.820446,0.002641,OK
+MPI_EXIT_CODE: 0
+
+===== M2 CONFIGURATION RUN 3 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+esaar.3151Problem obtaining CPU time base, detected to be 67 pico/cycle, adjusted to safe default 500 picos/cycle
+rank 0 on zara-hassan-VMware: threads=4 keys=500000 local=0.015188 comm=39.171076 merge=0.002365
+rank 1 on esaar: threads=4 keys=500000 local=0.010749 comm=8.401141 merge=0.001103
+RESULT,2,1000000,45.121838,0.015188,39.171076,0.002365,OK
+MPI_EXIT_CODE: 0
+

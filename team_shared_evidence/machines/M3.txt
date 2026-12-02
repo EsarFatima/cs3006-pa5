@@ -1,0 +1,33 @@
+==== PA5 machine report: M3 ====
+Captured               2026-11-30 08:17:00 UTC
+Hostname               haleemah-vmware
+User                   pa5
+OS                     Ubuntu 24.04.4 LTS
+Kernel                 6.18.45-23L0554-pdc
+Physical laptop         HP Victus 15-fa1xxx
+Environment            Ubuntu 24.04.4 LTS running in VirtualBox
+---- CPU ----
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              13th Gen Intel(R) Core(TM) i5-13420H
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+L3 cache:                                48 MiB (4 instances)
+Physical cores         4
+---- Memory ----
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       404Mi       7.3Gi       1.0Mi       283Mi       7.4Gi
+---- Power ----
+On AC power            yes
+---- Network ----
+enp0s3 UP 10.156.166.210/24
+Default interface      enp0s3
+Link type              Virtual machine bridged networking
+Link speed (Mb/s)      1000 (virtual adapter reported value)
+---- Toolchain ----
+gcc                    gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpicc                  mpicc: Open MPI 4.1.6 (Language: C)
+mpirun                 mpirun (Open MPI) 4.1.6
+SHA of pa5_common.h    151002e16a483b2c
+==== end ====

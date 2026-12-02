@@ -1,0 +1,20 @@
+Part D measurement notes
+========================
+
+Alternative distributed experiment:
+N = 1,000,000
+Seed = 3006
+Quicksort cutoff = 4096
+OpenMP threads per MPI rank = 4
+
+Three successful measurements were recorded for each machine count
+(m = 1, 2, 3, 4). The raw RESULT records are stored in results/raw.csv.
+
+The sequential baseline was measured separately using three runs.
+The summary tables and plots use median measurements.
+
+This 1,000,000-element experiment is an alternative workload and
+does not replace the required N = 134,217,728 experiment.
+
+Full-size M1-only measurements are recorded separately and are not
+mixed with the alternative distributed measurements.

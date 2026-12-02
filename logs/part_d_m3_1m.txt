@@ -1,0 +1,9 @@
+===== PART D ALTERNATIVE: M1 + M2 + M3, 1M =====
+Date: Wed Dec  2 02:37:05 PM PKT 2026
+N: 1000000 | Seed: 3006 | Cutoff: 4096
+OMP threads per rank: 4
+===== M3 CONFIGURATION RUN 1 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+

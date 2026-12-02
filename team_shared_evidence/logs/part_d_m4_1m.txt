@@ -1,0 +1,77 @@
+===== PART D ALTERNATIVE: FOUR MACHINES, 1M =====
+Date: Wed Dec  2 02:37:49 PM PKT 2026
+N: 1000000 | Seed: 3006 | Cutoff: 4096
+OMP threads per rank: 4
+===== M4 CONFIGURATION RUN 1 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+esaar.3483Problem obtaining CPU time base, detected to be 58 pico/cycle, adjusted to safe default 500 picos/cycle
+rank 0 on zara-hassan-VMware: threads=4 keys=250000 local=0.012561 comm=208.053786 merge=0.002560
+rank 1 on esaar: threads=4 keys=250000 local=0.003952 comm=31.580075 merge=0.004789
+rank 2 on haleemah-vmware: threads=4 keys=250000 local=0.104215 comm=266.985784 merge=0.009436
+rank 3 on Ubuntu-PDC: threads=4 keys=250000 local=0.013179 comm=225.787371 merge=0.004213
+RESULT,4,1000000,267.752997,0.104215,266.985784,0.009436,OK
+MPI_EXIT_CODE: 0
+
+===== M4 CONFIGURATION RUN 2 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=250000 local=0.008838 comm=72.396398 merge=0.002635
+rank 1 on esaar: threads=4 keys=250000 local=0.003284 comm=11.081191 merge=0.007602
+rank 2 on haleemah-vmware: threads=4 keys=250000 local=0.016189 comm=133.687672 merge=0.013814
+rank 3 on Ubuntu-PDC: threads=4 keys=250000 local=0.013779 comm=84.955208 merge=0.008889
+RESULT,4,1000000,135.950131,0.016189,133.687672,0.013814,OK
+MPI_EXIT_CODE: 0
+
+===== M4 CONFIGURATION RUN 3 =====
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+rank 0 on zara-hassan-VMware: threads=4 keys=250000 local=0.006493 comm=97.987962 merge=0.003049
+rank 1 on esaar: threads=4 keys=250000 local=0.007029 comm=9.784893 merge=0.004556
+rank 2 on haleemah-vmware: threads=4 keys=250000 local=0.022087 comm=129.342559 merge=0.019899
+rank 3 on Ubuntu-PDC: threads=4 keys=250000 local=0.013531 comm=116.157903 merge=0.018033
+RESULT,4,1000000,130.208333,0.022087,129.342559,0.019899,OK
+MPI_EXIT_CODE: 0
+

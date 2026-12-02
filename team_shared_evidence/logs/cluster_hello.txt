@@ -1,0 +1,24 @@
+CS3006 PA5 - Four-Machine Cluster Hello Test
+Mon Nov 30 02:13:43 PM PKT 2026
+
+Hostfile:
+m1 slots=1
+m2 slots=1
+m3 slots=1
+m4 slots=1
+
+MPI hostname output:
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+[1,0]<stdout>:zara-hassan-VMware
+[1,1]<stdout>:esaar
+[1,3]<stdout>:Ubuntu-PDC
+[1,2]<stdout>:haleemah-vmware
+
+Exit code: 0
